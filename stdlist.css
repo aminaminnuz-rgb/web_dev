@@ -1,0 +1,76 @@
+/* Center the container on the page */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #eef2f3;
+    margin: 0;
+  }
+  
+  /* Container styling */
+  .student-container {
+    font-family: "Arial", sans-serif;
+    padding: 20px;
+    width: 350px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Heading style */
+  .student-title {
+    text-align: center;
+    color: #333;
+    margin-bottom: 15px;
+  }
+  
+  /* Input section */
+  .input-section {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+  }
+  
+  .input-section input {
+    flex: 1;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    margin-right: 10px;
+  }
+  
+  .input-section button {
+    padding: 8px 15px;
+    border-radius: 6px;
+    border: none;
+    background-color: #0277bd;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .input-section button:hover {
+    background-color: #015a9c;
+  }
+  
+  /* List style */
+  .student-list {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .student-item {
+    background-color: #e3f2fd;
+    color: #0277bd;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .student-item:hover {
+    background-color: #bbdefb;
+  }
+  
